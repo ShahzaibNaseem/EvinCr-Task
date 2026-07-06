@@ -47,7 +47,7 @@ lib/
 
 ## 4. App Video
 
-[Watch App Demo Video](https://drive.google.com/file/d/xxxx/view)
+[Watch App Demo Video](https://drive.google.com/file/d/1ZRe3RlXQN0oxOfgu5kPmaYcbad_QFAhf/view?usp=sharing)
 
 ---
 
